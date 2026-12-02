@@ -1,0 +1,1 @@
+Open index.html in Chrome or upload all files to hosting. Configure the clinic telephone and WhatsApp in config.js. Current demo contact: +91 84540 06700. Appointment requests are sent to WhatsApp, not confirmed bookings. Imagery is illustrative; replace with approved client images and genuine testimonials before publication.
